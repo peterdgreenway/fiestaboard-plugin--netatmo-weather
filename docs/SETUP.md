@@ -73,6 +73,7 @@ CO2 {{netatmo_weather.indoor_co2}} PPM
 REGEN {{netatmo_weather.rain_today}} MM
 ```
 
+![Sample page with a green CO2 reading](./board-sample-page.png)
 
 The green tile in front of the CO2 reading comes from the plugin's default color rules — nothing in the template asks for it.
 
@@ -80,9 +81,11 @@ The green tile in front of the CO2 reading comes from the plugin's default color
 
 The board updates on your page's normal schedule. The station itself measures every five minutes, so a refresh interval of five to ten minutes is as fresh as the data ever gets.
 
+![Netatmo Weather on a Flagship](./board-display.png)
 
 On a Note the same station re-wraps to three rows, and the humidity is dropped rather than the room names:
 
+![Netatmo Weather on a Note](./board-note.png)
 
 ## Template Variables
 

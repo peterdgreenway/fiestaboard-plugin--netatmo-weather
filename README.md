@@ -2,6 +2,7 @@
 
 Put a Netatmo Weather Station on the board — one module per row, name on the left, reading on the right.
 
+![Netatmo Weather Display](./docs/board-display.png)
 
 **→ [Setup Guide](./docs/SETUP.md)**
 
@@ -11,6 +12,7 @@ The plugin reads `getstationsdata` for the account you connect and turns every m
 
 The layout is built for the board it is rendering on. A Flagship (22×6) fits six modules with humidity next to each temperature; a Note (15×3) fits three, and drops the second reading rather than shortening the room names. The module order is yours, so the three that survive on a Note are the three you ranked first.
 
+![Netatmo Weather on a Note](./docs/board-note.png)
 
 Modules are chosen from a picker fed by the account itself — no module ids to copy by hand — and each one can carry a short name for the board, because "Wohnzimmer Erdgeschoss" is 23 tiles before a single degree is shown.
 
@@ -104,6 +106,7 @@ CO2 {{netatmo_weather.indoor_co2}} PPM
 REGEN {{netatmo_weather.rain_today}} MM
 ```
 
+![Sample page with a green CO2 reading](./docs/board-sample-page.png)
 
 `indoor_co2` and `outdoor_temp` ship with color rules, so the CO2 reading is green below 800 ppm, yellow past 800, orange past 1000 and red past 1400 — no template syntax needed, the colored tile is prepended for you. Both are editable per board under the plugin's color settings.
 
@@ -119,6 +122,7 @@ Color rules attach to top-level variables only — FiestaBoard's color engine re
 {{= COLOR(IF(netatmo_weather.modules.2.co2 >= 1000, "red", IF(netatmo_weather.modules.2.co2 >= 800, "yellow", "green"))) }}{{netatmo_weather.modules.2.name}} {{netatmo_weather.modules.2.co2}} PPM
 ```
 
+![A color per room, green at 612 ppm and red at 1180](./docs/board-co2-colors.png)
 
 Three things decide whether it works when you paste it:
 

@@ -623,5 +623,28 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "docs/board-display.png",
+      "alt": "Netatmo Weather showing six modules with temperature and humidity on a Vestaboard Flagship",
+      "caption": "Every module of the station on a Flagship",
+      "primary": true
+    },
+    {
+      "src": "docs/board-note.png",
+      "alt": "Netatmo Weather showing three rooms on a Vestaboard Note",
+      "caption": "The same station re-laid out for a Note — three rows, humidity dropped rather than the room names"
+    },
+    {
+      "src": "docs/board-sample-page.png",
+      "alt": "A template page combining the station name, two module rows, a green CO2 reading and the rainfall",
+      "caption": "A template page of your own, with the CO2 color rule firing green below 800 ppm"
+    },
+    {
+      "src": "docs/board-co2-colors.png",
+      "alt": "Three rooms with their CO2 readings, each preceded by a green, yellow or red tile",
+      "caption": "A colour per room, decided in the template with an inline COLOR(IF(...)) formula"
+    }
+  ],
   "release_date": "Tue, 29-Dec-2026"
 }
